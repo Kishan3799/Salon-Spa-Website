@@ -1,0 +1,244 @@
+/* ============================================
+   PRICING PAGE
+   ============================================ */
+.pricing-hero {
+  text-align: center;
+}
+
+/* ============================================
+   PACKAGES GRID
+   ============================================ */
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.package-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border: 1.5px solid var(--color-border-rose);
+}
+
+.package-card--popular {
+  border-color: var(--color-primary-container);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-8px);
+}
+
+.package-card--bridal {
+  border-color: var(--color-accent-gold);
+}
+
+/* Badge */
+.package-card__badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.3rem 1.1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-container));
+  color: white;
+}
+
+.package-card__badge--gold {
+  background: linear-gradient(135deg, #8B6914, var(--color-accent-gold));
+}
+
+/* Header */
+.package-card__header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--color-border-rose);
+}
+
+.package-card__name {
+  font-size: 1.1rem;
+}
+
+.package-card__tagline {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+.package-card__price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.package-card__price-value {
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.package-card__price-unit {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+/* Includes list */
+.package-card__includes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  flex: 1;
+}
+
+.package-card__includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  font-size: 0.875rem;
+  color: var(--color-on-surface-variant);
+  line-height: 1.5;
+}
+
+.package-card__check {
+  color: var(--color-primary-container);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.package-card__cta {
+  width: 100%;
+  text-align: center;
+}
+
+/* ============================================
+   À LA CARTE
+   ============================================ */
+.alacarte-section {
+  background: var(--color-surface-container);
+}
+
+.alacarte-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.alacarte-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  border: 1px solid var(--color-border-rose);
+}
+
+.alacarte-block__title {
+  font-size: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border-rose);
+}
+
+.alacarte-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.alacarte-item {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.alacarte-item__name {
+  font-size: 0.875rem;
+  color: var(--color-on-surface-variant);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.alacarte-item__dots {
+  flex: 1;
+  border-bottom: 1.5px dotted var(--color-outline-variant);
+  min-width: 20px;
+  margin-bottom: 3px;
+}
+
+.alacarte-item__price {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   DISCLAIMER
+   ============================================ */
+.pricing-disclaimer {
+  margin-top: 2.5rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-surface-white);
+  border: 1px solid var(--color-border-rose);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.pricing-disclaimer__icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.pricing-disclaimer p {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  font-style: italic;
+}
+
+/* ============================================
+   PRICING CTA
+   ============================================ */
+.pricing-cta {
+  background: var(--color-surface-white);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1199px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .package-card--popular {
+    transform: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .alacarte-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+}

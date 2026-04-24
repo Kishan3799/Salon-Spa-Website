@@ -1,0 +1,264 @@
+/* ============================================
+   CONTACT PAGE
+   ============================================ */
+.contact-hero {
+  text-align: center;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.contact-section {
+  background: var(--color-surface-container);
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ============================================
+   LEFT — Map + Contact Info
+   ============================================ */
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-map {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border-rose);
+  background: var(--color-surface-container);
+}
+
+.contact-info-card {
+  border: 1px solid var(--color-border-rose);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+}
+
+.contact-info-item__icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  width: 28px;
+  text-align: center;
+}
+
+.contact-info-item__label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary-container);
+  margin-bottom: 0.25rem;
+}
+
+.contact-info-item__value {
+  font-size: 0.9375rem;
+  color: var(--color-on-surface);
+  font-weight: 500;
+  transition: color var(--duration-fast);
+  text-decoration: none;
+  line-height: 1.5;
+  display: block;
+}
+
+.contact-info-item__value:hover {
+  color: var(--color-primary);
+}
+
+/* ============================================
+   RIGHT — Hours + Social + CTA
+   ============================================ */
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: calc(var(--nav-height) + 1.5rem);
+}
+
+/* Hours */
+.contact-hours {
+  border: 1px solid var(--color-border-rose);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-hours__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contact-hours__note {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hours-table td {
+  padding: 0.5rem 0;
+  font-size: 0.875rem;
+}
+
+.hours-table__day {
+  color: var(--color-on-surface-variant);
+  font-weight: 500;
+  width: 40%;
+}
+
+.hours-table__time {
+  color: var(--color-on-surface);
+  width: 50%;
+}
+
+.hours-table__now {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hours-table__row--today td {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.hours-table tr {
+  border-bottom: 1px solid var(--color-border-rose);
+}
+
+.hours-table tr:last-child {
+  border-bottom: none;
+}
+
+/* Social */
+.contact-social {
+  border: 1px solid var(--color-border-rose);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-social__sub {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  margin-top: -0.5rem;
+}
+
+.contact-social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-social-item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-rose);
+  background: var(--color-surface-white);
+  text-decoration: none;
+  transition: all var(--duration-fast) var(--ease-smooth);
+  cursor: pointer;
+}
+
+.contact-social-item:hover {
+  border-color: var(--color-primary-container);
+  background: var(--color-accent-blush);
+  transform: translateX(4px);
+}
+
+.contact-social-item__icon {
+  font-size: 1.2rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.contact-social-item__platform {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.contact-social-item__handle {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.contact-social-item__arrow {
+  margin-left: auto;
+  color: var(--color-primary-container);
+  font-size: 1.1rem;
+  transition: transform var(--duration-fast);
+}
+
+.contact-social-item:hover .contact-social-item__arrow {
+  transform: translateX(4px);
+}
+
+/* Book CTA */
+.contact-book-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  padding: 1.5rem;
+  background: var(--color-accent-blush);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border-rose);
+  text-align: center;
+}
+
+.contact-book-cta p {
+  color: var(--color-on-surface-variant);
+  font-size: 0.9rem;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1023px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-right {
+    position: static;
+  }
+}

@@ -1,0 +1,212 @@
+/* ============================================
+   SERVICES PAGE
+   ============================================ */
+.services-hero {
+  text-align: center;
+}
+
+.page-hero__title {
+  color: var(--color-on-surface);
+  margin-bottom: 0.75rem;
+}
+
+.page-hero__subtitle {
+  color: var(--color-text-secondary);
+  max-width: 58ch;
+  margin-inline: auto;
+}
+
+/* ============================================
+   TABS
+   ============================================ */
+.services-tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 0.25rem;
+}
+
+.services-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.services-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-on-surface-variant);
+  background: var(--color-surface-container);
+  border: 1.5px solid transparent;
+  transition: all var(--duration-fast) var(--ease-smooth);
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.services-tab:hover {
+  color: var(--color-primary);
+  background: var(--color-accent-blush);
+}
+
+.services-tab.is-active {
+  color: var(--color-on-primary);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
+  border-color: transparent;
+  box-shadow: var(--shadow-sm);
+}
+
+.services-tab__icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* ============================================
+   SERVICES GRID
+   ============================================ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.service-detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border: 1px solid var(--color-border-rose);
+  transition: border-color var(--duration-base), transform var(--duration-base), box-shadow var(--duration-base);
+}
+
+.service-detail-card:hover {
+  border-color: var(--color-primary-container);
+}
+
+.service-detail-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.service-detail-card__name {
+  font-size: 1.05rem;
+  flex: 1;
+}
+
+.service-detail-card__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.service-detail-card__duration {
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.service-detail-card__price {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.service-detail-card__desc {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.service-detail-card__cta {
+  align-self: flex-start;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   CATEGORY CTA
+   ============================================ */
+.services-category-cta {
+  margin-top: 3rem;
+  padding: 2.5rem;
+  background: var(--color-accent-blush);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border-rose);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.services-category-cta p {
+  color: var(--color-on-surface-variant);
+  max-width: 44ch;
+}
+
+/* ============================================
+   SPA TEASER
+   ============================================ */
+.spa-teaser {
+  background: var(--color-surface-container);
+}
+
+.spa-teaser__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.spa-teaser__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 280px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1023px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .services-category-cta {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .spa-teaser__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-detail-card__header {
+    flex-direction: column;
+  }
+
+  .service-detail-card__meta {
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 0.75rem;
+  }
+}

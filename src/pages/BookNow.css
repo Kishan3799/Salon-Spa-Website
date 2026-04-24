@@ -1,0 +1,231 @@
+/* ============================================
+   BOOK NOW PAGE
+   ============================================ */
+.booknow-hero {
+  text-align: center;
+}
+
+/* ============================================
+   LAYOUT — Split 2 columns
+   ============================================ */
+.booknow-section {
+  background: var(--color-surface-container);
+}
+
+.booknow-layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ============================================
+   LEFT PANEL
+   ============================================ */
+.booknow-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: calc(var(--nav-height) + 2rem);
+}
+
+.booknow-info-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  border: 1px solid var(--color-border-rose);
+}
+
+.booknow-perks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.booknow-perks li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--color-on-surface-variant);
+}
+
+.booknow-perk__icon {
+  font-size: 1.1rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.booknow-contact-card {
+  border: 1px solid var(--color-border-rose);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--color-accent-blush) 0%, var(--color-surface-white) 100%);
+}
+
+.booknow-contact-title {
+  font-family: var(--font-serif);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.booknow-phone {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color var(--duration-fast);
+}
+
+.booknow-phone:hover {
+  color: var(--color-primary-container);
+}
+
+.booknow-hours-note {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+/* ============================================
+   FORM
+   ============================================ */
+.booknow-form-wrap {
+  min-width: 0;
+}
+
+.booknow-form {
+  border: 1px solid var(--color-border-rose);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.booknow-form__title {
+  font-size: 1.25rem;
+  color: var(--color-on-surface);
+}
+
+.booknow-form__date-note {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  margin-top: -0.75rem;
+}
+
+.booknow-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.booknow-form__full {
+  grid-column: 1 / -1;
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.booknow-form__submit {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  position: relative;
+}
+
+.booknow-form__submit:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+/* Spinner */
+.booknow-spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================
+   SUCCESS STATE
+   ============================================ */
+.booknow-success {
+  border: 1px solid var(--color-border-rose);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 3rem 2rem;
+}
+
+.booknow-success__icon {
+  font-size: 3rem;
+  animation: bounce 0.8s ease;
+}
+
+@keyframes bounce {
+  0%   { transform: scale(0.5); opacity: 0; }
+  60%  { transform: scale(1.15); opacity: 1; }
+  80%  { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+.booknow-success__title {
+  color: var(--color-primary);
+}
+
+.booknow-success__msg {
+  color: var(--color-text-secondary);
+  max-width: 44ch;
+  line-height: 1.7;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1023px) {
+  .booknow-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booknow-left {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .booknow-info-card,
+  .booknow-contact-card {
+    flex: 1;
+    min-width: 240px;
+  }
+}
+
+@media (max-width: 639px) {
+  .booknow-form__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booknow-form__full {
+    grid-column: auto;
+  }
+
+  .booknow-left {
+    flex-direction: column;
+  }
+}
