@@ -99,7 +99,7 @@ export default function Footer() {
 
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
-          <p>&copy; {year} Velvet Glow Salon &amp; Spa. All rights reserved.</p>
+          <p>Velvet Glow Salon &amp; Spa. &copy; {year} Designed by <a href="https://craftkoder.com" target="_blank" rel="noopener noreferrer" className="footer__link">CraftKoder</a> All rights reserved.</p>
           <div className="footer__legal">
             <a href="#" className="footer__link">Privacy Policy</a>
             <span aria-hidden="true">·</span>
